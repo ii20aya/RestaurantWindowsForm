@@ -1,0 +1,464 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.consoletest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj|solutionrelative:restaurantos.consoletest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|RestaurantOS.Data\\RestaurantOS.Data.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.data\\context\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|RestaurantOS.Data\\RestaurantOS.Data.csproj|solutionrelative:restaurantos.data\\context\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.consoletest\\restaurantos.consoletest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj|solutionrelative:restaurantos.consoletest\\restaurantos.consoletest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\iorderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\iorderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\idailyreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\idailyreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\orderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\orderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\dailyreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\dailyreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|RestaurantOS.Services\\RestaurantOS.Services.csproj|solutionrelative:restaurantos.services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|RestaurantOS.Data\\RestaurantOS.Data.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.data\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|RestaurantOS.Data\\RestaurantOS.Data.csproj|solutionrelative:restaurantos.data\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|RestaurantOS.Data\\RestaurantOS.Data.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.data\\models\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|RestaurantOS.Data\\RestaurantOS.Data.csproj|solutionrelative:restaurantos.data\\models\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|solutionrelative:restaurantos.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\restaurantos.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|solutionrelative:restaurantos.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.ui\\restaurantos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|solutionrelative:restaurantos.ui\\restaurantos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|d:\\restaurantos_clean\\restaurantos_clean\\restaurantos.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|RestaurantOS.UI\\RestaurantOS.csproj|solutionrelative:restaurantos.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:47:24.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.ConsoleTest\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.ConsoleTest\\Program.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.ConsoleTest\\Program.cs",
+              "RelativeToolTip": "RestaurantOS.ConsoleTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:34:37.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:48:10.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\IPaymentService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IPaymentService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\IPaymentService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswCAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:46:28.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RestaurantOS.ConsoleTest.csproj",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj",
+              "RelativeDocumentMoniker": "RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj",
+              "RelativeToolTip": "RestaurantOS.ConsoleTest\\RestaurantOS.ConsoleTest.csproj",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA0AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-30T05:37:03.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RestaurantDbContext.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Data\\Context\\RestaurantDbContext.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Data\\Context\\RestaurantDbContext.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Data\\Context\\RestaurantDbContext.cs",
+              "RelativeToolTip": "RestaurantOS.Data\\Context\\RestaurantDbContext.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:34:57.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\IOrderService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvyUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:45:09.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOrderItemService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IOrderItemService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\IOrderItemService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IOrderItemService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\IOrderItemService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:44:32.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IInventoryService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IInventoryService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\IInventoryService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IInventoryService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\IInventoryService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvyAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:43:41.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IDailyReportService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IDailyReportService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\IDailyReportService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\IDailyReportService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\IDailyReportService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwB0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:42:43.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:42:10.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\UserService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:42:05.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\ProductService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\ProductService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\ProductService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\ProductService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:42:01.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\PaymentService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\PaymentService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\PaymentService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\PaymentService.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAA4wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:41:54.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\OrderService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\OrderService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\OrderService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\OrderService.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:41:47.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderItemService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\OrderItemService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\OrderItemService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\OrderItemService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\OrderItemService.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAUwIwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:41:20.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\InventoryService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\InventoryService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\InventoryService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\InventoryService.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:41:16.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DailyReportService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\DailyReportService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\DailyReportService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\DailyReportService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\DailyReportService.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:41:10.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\CategoryService.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Services\\Implementations\\CategoryService.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Services\\Implementations\\CategoryService.cs",
+              "RelativeToolTip": "RestaurantOS.Services\\Implementations\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:41:02.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Data\\Models\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Data\\Models\\Enums\\Enums.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Data\\Models\\Enums\\Enums.cs",
+              "RelativeToolTip": "RestaurantOS.Data\\Models\\Enums\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:40:54.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RestaurantOS.csproj",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\RestaurantOS.csproj",
+              "RelativeDocumentMoniker": "RestaurantOS.UI\\RestaurantOS.csproj",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\RestaurantOS.csproj",
+              "RelativeToolTip": "RestaurantOS.UI\\RestaurantOS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAWwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-30T05:36:21.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.UI\\MainForm.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\MainForm.cs [Design]",
+              "RelativeToolTip": "RestaurantOS.UI\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:36:10.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.UI\\Program.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\Program.cs",
+              "RelativeToolTip": "RestaurantOS.UI\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:35:28.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.UI\\MainForm.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.UI\\MainForm.cs",
+              "RelativeToolTip": "RestaurantOS.UI\\MainForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA1wAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:35:11.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Models.cs",
+              "DocumentMoniker": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Data\\Models\\Models.cs",
+              "RelativeDocumentMoniker": "RestaurantOS.Data\\Models\\Models.cs",
+              "ToolTip": "D:\\RestaurantOS_Clean\\RestaurantOS_Clean\\RestaurantOS.Data\\Models\\Models.cs",
+              "RelativeToolTip": "RestaurantOS.Data\\Models\\Models.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T05:35:02.549Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 168,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1284,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

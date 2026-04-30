@@ -1,0 +1,14 @@
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\bin\Debug\net9.0\RestaurantOS.Data.deps.json
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\bin\Debug\net9.0\RestaurantOS.Data.runtimeconfig.json
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\bin\Debug\net9.0\RestaurantOS.Data.dll
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\bin\Debug\net9.0\RestaurantOS.Data.pdb
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.csproj.AssemblyReference.cache
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.AssemblyInfoInputs.cache
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.AssemblyInfo.cs
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.csproj.CoreCompileInputs.cache
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.dll
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\refint\RestaurantOS.Data.dll
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.pdb
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\RestaurantOS.Data.genruntimeconfig.cache
+D:\RestaurantOS_Clean\RestaurantOS_Clean\RestaurantOS.Data\obj\Debug\net9.0\ref\RestaurantOS.Data.dll
